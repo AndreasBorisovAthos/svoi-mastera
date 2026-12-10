@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://svoi-mastera.gr/sitemap.xml
